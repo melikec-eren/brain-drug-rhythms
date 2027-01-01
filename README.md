@@ -1,6 +1,6 @@
 # Drug targets and drug transporters in the human brain are not rhythmic as a group
 
-10.5281/zenodo.25866545
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25866545.svg)](https://doi.org/10.5281/zenodo.25866545)
 
 Chronopharmacology rests on the claim that the time at which a drug is given matters because its targets and its transporters vary across the day. This repository tests that claim directly in post-mortem human prefrontal cortex, where the hour of death is recorded, and the pre-specified answer is no. Neither the efflux transporters that govern how much of a drug reaches the brain, nor the solute carriers, nor the human targets of approved drugs are more rhythmic than random gene sets of the same size. The clock genes in the same samples are strongly rhythmic, so this is a result, not a failed measurement.
 
