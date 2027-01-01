@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this analysis, please cite it as below."
+title: "Drug targets and drug transporters in the human brain are not rhythmic as a group"
+abstract: "A pre-specified test of whether efflux transporters, solute carriers and the human targets of approved drugs vary with time of day in post-mortem human prefrontal cortex, with thresholds set against random gene sets rather than against zero."
+type: software
+authors:
+  - family-names: "Eren"
+    given-names: "Melike Cansel"
+    orcid: "https://orcid.org/0000-0001-8629-6145"
+repository-code: "https://github.com/melikec-eren/brain-drug-rhythms"
+license: MIT
+keywords:
+  - chronopharmacology
+  - circadian
+  - human cortex
+  - drug targets
+  - transcriptomics
